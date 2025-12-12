@@ -19,6 +19,19 @@ Operations and Time Complexity:
 <img width="629" height="163" alt="image" src="https://github.com/user-attachments/assets/60dce84c-4d57-4eff-8290-115985f6b51d" />
 
 
+Posts Storage
+- Each user maintains a list of posts. 
+Alternatives considered:
+
+
+List: Append operations are O(1) on average and retrieval of posts is simple and efficient.
+Linked list: Insertions are O(1) if they’re at the start or end but retrieval is O(n).
+Heap/Priority Queue: Considered if posts were to be sorted by timestamp for feed generation - ended up sorting them using merge sort with the followed users/current user.
+
+
+Decision: A list was chosen for simplicity, with feed generation handled by merging posts from followed users. Since feeds are generated dynamically, the O(n) complexity of iterating over multiple lists is acceptable given the expected scale of the project.
+
+
 
 </div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
